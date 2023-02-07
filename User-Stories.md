@@ -35,7 +35,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying all products.
       * So that I can easily log out to keep my information secure.
 
 ## Product Listings
@@ -43,20 +43,28 @@
 * As a shopper, I want to see a list of products so that I can choose what to purchase.
 * As a shopper, I want to see details of a specific product, such as its price, description, and images, so that I can make informed decisions about what 
     to buy.
+* As a seller, I want to be able to add products to sell, update my product listing, and delete products.
+  * I would like the website to take me to the new product when adding or updating a product.
+  * I would like the website to take me to the list of all products after deleting a product.
+
 
 ## Shopping Cart
 
-* As a shopper, I want to add items to my shopping cart so that I can keep track of what I want to purchase.
+* As a shopper, I want to add items or remove items in my shopping cart so that I can keep track of what I want to purchase.
 * As a shopper, I want to view the contents of my shopping cart so that I can see what I have selected to purchase.
-* As a shopper, I want to be able to adjust the quantities of items in my shopping cart so that I can make changes to my order.
+  * When my purchase is completed I would like to be shown a notification once my purchase is complete
+    * I would like an invoice listing my purchased items
+
 
 ## Comments / Reviews
 
 * As a shopper, I want to be able to see reviews and comments left by other customers about a product so that I can get a better understanding of its 
    quality and performance.
-*As a shopper, I want to be able to leave my own review or comment about a product so that I can share my thoughts with others.
+* As a shopper, I want to be able to leave my own review or comment about a product so that I can share my thoughts with others.
+  * As a shopper, I want to be able to update or delete my own review or comment about a product.
+    * I want to taken to the product reviews after adding, updating, or deleting my review.
+
 
 ## Search
 
-* As a shopper, I want to be able to search for products by keyword so that I can easily find what I am looking for.
-* As a shopper, I want to be able to filter my search results by category, price range, or other criteria so that I can refine my search results.
+* As a shopper, I want to be able to create a search for products by keyword so that I can easily get a list of products I am interested in.
