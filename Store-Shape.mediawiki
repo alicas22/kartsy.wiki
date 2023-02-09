@@ -1,0 +1,50 @@
+  session: {
+    user: {
+       userData
+    }
+  },
+  carts: {
+    singleCart: {
+       cartData
+    },
+    Product: {
+      productData,
+    },
+  },
+  products: {
+    allProducts: {
+      [productId]: {
+        productData,
+      },
+      optionalOrderedList: [],
+    },
+    singleProduct: {
+      productData,
+      ProductImages: [imagesData],
+      Owner: {
+        ownerData,
+      },
+    },
+  },
+  reviews: {
+    allReviews: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        Product: {
+          productData,
+        },
+      },
+    },
+    singleReview: {
+      reviewData,
+      User: {
+        userData,
+      },
+      Product: {
+        productData,
+      },
+    },
+  }
