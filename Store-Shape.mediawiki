@@ -5,10 +5,9 @@
   },
   carts: {
     singleCart: {
-       cartData
-    },
-    Product: {
-      productData,
+      cartData,
+      Product: {
+        productData,
     },
   },
   products: {
