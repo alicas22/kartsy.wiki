@@ -3,17 +3,17 @@
        userData
     }
   },
-  carts: {
-    singleCart: {
-      cartData,
-      Product: {
-        productData,
+  cart: {
+    cartData,
+    ShoppingCartItems: {
+      shoppingCartItemsData,
     },
   },
   products: {
     allProducts: {
       [productId]: {
         productData,
+        ProductImages: [imagesData],
       },
       optionalOrderedList: [],
     },
