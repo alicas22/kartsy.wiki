@@ -3,11 +3,11 @@
        userData
     }
   },
-  cart: {
-    cartData,
-    ShoppingCartItems: {
-      shoppingCartItemsData,
-    },
+  cartItems: {
+    allCartItems: {
+      [cartItemId]: {
+        cartItemData,
+    }, 
   },
   products: {
     allProducts: {
@@ -15,7 +15,6 @@
         productData,
         ProductImages: [imagesData],
       },
-      optionalOrderedList: [],
     },
     singleProduct: {
       productData,
