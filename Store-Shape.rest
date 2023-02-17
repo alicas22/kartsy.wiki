@@ -1,7 +1,7 @@
 session: {
   user: {
      userData
-  }
+  },
 },
 cart: {
   allCartItems: {
