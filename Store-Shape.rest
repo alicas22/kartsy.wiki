@@ -1,4 +1,4 @@
-
+```
 session: {
   user: {
      userData
@@ -31,4 +31,4 @@ search: {
       productData,
    },
 }
-  
+  ```
