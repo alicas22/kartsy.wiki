@@ -3,7 +3,7 @@
        userData
     }
   },
-  cartItems: {
+  cart: {
     allCartItems: {
       [cartItemId]: {
         cartItemData,
@@ -13,36 +13,21 @@
     allProducts: {
       [productId]: {
         productData,
-        ProductImages: [imagesData],
       },
     },
     singleProduct: {
       productData,
-      ProductImages: [imagesData],
-      Owner: {
-        ownerData,
       },
     },
   },
   reviews: {
-    allReviews: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
-        },
-        Product: {
-          productData,
-        },
-      },
-    },
-    singleReview: {
+    [reviewId]: {
       reviewData,
-      User: {
-        userData,
-      },
-      Product: {
-        productData,
-      },
     },
+  },
+  search: {
+    [productId]: {
+        productData,
+     },
   }
+  
