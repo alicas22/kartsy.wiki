@@ -23,8 +23,15 @@ products: {
   },
 },
 reviews: {
-  [reviewId]: {
-    reviewData,
+  allReviews: {
+    [reviewId]: {
+      reviewData,
+    }
+  },
+  productReviews: {
+    [reviewId]: {
+      reviewData,
+    },
   },
 },
 search: {
